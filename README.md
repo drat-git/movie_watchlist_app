@@ -1,17 +1,12 @@
-# movie_watchlist_app
+# Movie Watchlist
 
-A new Flutter project.
+Tap one of the five movies to see its poster, cast, and synopsis. Tap the bookmark on the details screen, then return to the home screen and open **View Watchlist** to see your picks. Bookmarks last until the app restarts.
 
-## Getting Started
+## Run on Android
 
-This project is a starting point for a Flutter application.
+Connect an Android device and run these commands from the project folder.
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```sh
+flutter pub get
+flutter run
+```
