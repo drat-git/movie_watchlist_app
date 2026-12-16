@@ -53,8 +53,8 @@ class _HomeScreenState extends State<HomeScreen> {
                       borderRadius: BorderRadius.circular(8),
                       child: Image.asset(
                         movie.posterPath,
-                        width: 56,
-                        height: 80,
+                        width: 38,
+                        height: 56,
                         fit: BoxFit.cover,
                       ),
                     ),

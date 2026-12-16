@@ -35,8 +35,8 @@ class _WatchlistScreenState extends State<WatchlistScreen> {
                   child: ListTile(
                     leading: Image.asset(
                       movie.posterPath,
-                      width: 50,
-                      height: 70,
+                      width: 38,
+                      height: 56,
                       fit: BoxFit.cover,
                     ),
                     title: Text(movie.title),

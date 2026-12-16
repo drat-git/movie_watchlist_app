@@ -40,11 +40,20 @@ class _DetailsScreenState extends State<DetailsScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Image.asset(
-              movie.posterPath,
-              height: 320,
+            Container(
               width: double.infinity,
-              fit: BoxFit.cover,
+              color: Theme.of(context).colorScheme.primaryContainer,
+              padding: const EdgeInsets.only(top: 8, bottom: 20),
+              child: Center(
+                child: ClipRRect(
+                  borderRadius: BorderRadius.circular(12),
+                  child: Image.asset(
+                    movie.posterPath,
+                    height: 320,
+                    fit: BoxFit.contain,
+                  ),
+                ),
+              ),
             ),
             Padding(
               padding: const EdgeInsets.all(20),
